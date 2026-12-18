@@ -1,0 +1,25 @@
+$ python3 -IBS submission/schur.py
+rank at most one 11776 full-rank triples all nonzero 6240
+checked all scalar Hermitian relations
+
+$ python3 -BS submission/conditioning.py
+m 3 tensors 32 rank cuts (two groups) 48
+m 4 tensors 12 rank cuts (two groups) 18
+
+$ python3 -IBS submission/pencils.py
+six-dimensional control: E+1 = 1 RHS = 32
+m kind samples | lines none one three | pencil-points good bad-nonzero nonzero-T2
+4 pure 2 | 0 0 0 0 | 256 0 254 0
+4 diagonal 32 | 288 0 158 130 | 0 0 0 0
+4 hermitian 32 | 348 0 156 192 | 272 66 174 28
+4 free 32 | 188 15 49 71 | 130 33 65 8
+5 pure 2 | 0 0 0 0 | 1024 768 254 384
+5 diagonal 6 | 0 0 0 0 | 0 0 0 0
+5 hermitian 6 | 0 0 0 0 | 208 74 128 34
+5 free 6 | 0 0 0 0 | 58 14 38 3
+6 pure 2 | 0 0 0 0 | 4096 0 4094 0
+6 diagonal 5 | 825 0 476 349 | 0 0 0 0
+6 hermitian 5 | 825 0 466 359 | 640 228 407 112
+6 free 5 | 441 43 132 145 | 172 61 106 33
+OK; removing the Hermitian restriction permits failure on 58 lines.
+
